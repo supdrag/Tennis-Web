@@ -1,0 +1,26 @@
+:root {
+  --bg: #f9fcf2;
+  --bg-strong: #f0f7e4;
+  --surface: rgba(231, 245, 255, 0.9);
+  --surface-soft: rgba(236, 248, 255, 0.88);
+  --surface-strong: #f5fbff;
+  --line: rgba(65, 89, 35, 0.1);
+  --text: #183722;
+  --text-soft: #3e6349;
+  --brand: #f0bf3f;
+  --brand-deep: #ce940f;
+  --mint: #7ec98c;
+  --mint-deep: #4d9859;
+  --sky: #86cde8;
+  --sky-deep: #1f66b2;
+  --gold: #ffd66b;
+  --danger: #dd6b4d;
+  --shadow-lg: 0 20px 40px rgba(67, 101, 35, 0.11);
+  --shadow-md: 0 10px 20px rgba(67, 101, 35, 0.08);
+  --radius-xl: 28px;
+  --radius-lg: 20px;
+  --radius-md: 14px;
+  --radius-sm: 10px;
+  --font-display: "Avenir Next", "Trebuchet MS", "Segoe UI", sans-serif;
+  --font-body: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+}

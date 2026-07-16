@@ -1,0 +1,22 @@
+# 智能网球助教 目录说明（精简版）
+
+## 根目录
+- `api/` 前端接口封装（auth/class/report/sport/dashboard/user/teacher）
+- `assets/styles/` 全局样式与主题
+- `components/` 公共组件（图表、报告卡片、设备卡片等）
+- `docs/` 文档与数据库初始化脚本
+- `imgs/` 图片源素材（与 `public/imgs/` 保持同步）
+- `layouts/` 应用框架布局
+- `public/imgs/` 静态图片资源
+- `router/` 路由与守卫
+- `server/` Node API（Express + MySQL）
+- `store/` Pinia 状态管理
+- `utils/` 工具函数（request、mqtt、format、pdf）
+- `views/` 页面（common/student/teacher）
+
+## 关键文件
+- `.env` 前端环境变量（默认非 mock）
+- `.env.api` 后端环境变量（MySQL 连接）
+- `vite.config.js` Vite 配置与 API 代理
+- `docs/database/mysql-init.sql` MySQL 建表与种子数据
+- `dist/` 前端构建产物目录
